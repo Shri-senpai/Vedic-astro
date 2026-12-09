@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pyswisseph
+pydantic
+python-dotenv
+httpx
+google-api-python-client
+google-auth
+python-docx
+timezonefinder
+geopy
+pytz
+pytest
