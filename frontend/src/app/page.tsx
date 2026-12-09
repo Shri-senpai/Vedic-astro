@@ -5,7 +5,7 @@ import RulebookExplorer from "@/components/RulebookExplorer";
 import BeginnerGuideBanner from "@/components/BeginnerGuideBanner";
 import ReportDashboard from "@/components/ReportDashboard";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://vedic-astro-0016.onrender.com";
 
 export default function HomePage() {
   const [activeTab, setActiveTab] = useState<"report" | "rulebook">("report");
