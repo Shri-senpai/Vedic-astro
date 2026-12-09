@@ -156,9 +156,11 @@ def _run_all_calculations(req: ReportRequest) -> dict:
     }
 
 
+@app.get("/")
+@app.head("/")
 @app.get("/health")
 def health():
-    return {"status": "ok"}
+    return {"status": "ok", "service": "jyotish-backend"}
 
 
 @app.get("/api/rulebook")
